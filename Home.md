@@ -10,3 +10,11 @@ laurence_souppayaraza@msn.com
 ******
 Management des IMU
 https://www.enib.fr/~kerhoas/rescapt_cours_mpu9250.html
+
+
+
+******
+HARDWARE
+******
+LSM303D 3D Compass and Accelerometer Carrier with Voltage Regulator
+https://www.pololu.com/product/2127
