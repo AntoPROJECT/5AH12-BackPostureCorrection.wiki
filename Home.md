@@ -4,4 +4,9 @@ thomas.leborgne@outlook.fr
 aissatoudeme911@yahoo.fr
 laurence_souppayaraza@msn.com
 
+
+******
+ CODE
+******
+Management des IMU
 https://www.enib.fr/~kerhoas/rescapt_cours_mpu9250.html
