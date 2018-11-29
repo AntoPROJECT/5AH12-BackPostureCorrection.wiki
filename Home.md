@@ -1,6 +1,6 @@
 Welcome to the 5AH12-BackPostureCorrection wiki!
 
-thomas.leborgne@outlook.fr
+thomas.le_borgne@etu.upmc.fr
 aissatoudeme911@yahoo.fr
 laurence_souppayaraza@msn.com
 
