@@ -18,3 +18,4 @@ HARDWARE
 ******
 LSM303D 3D Compass and Accelerometer Carrier with Voltage Regulator
 https://www.pololu.com/product/2127
+https://www.pololu.com/file/0J703/LSM303D.pdf
