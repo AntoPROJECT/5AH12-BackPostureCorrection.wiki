@@ -1,0 +1,7 @@
+Welcome to the 5AH12-BackPostureCorrection wiki!
+
+thomas.leborgne@outlook.fr
+aissatoudeme911@yahoo.fr
+laurence_souppayaraza@msn.com
+
+https://www.enib.fr/~kerhoas/rescapt_cours_mpu9250.html
