@@ -9,17 +9,19 @@ herbert.antoine@hotmail.fr
 ******
  CODE
 ******
-Management des IMU
-https://www.enib.fr/~kerhoas/rescapt_cours_mpu9250.html
 
-
+//
 
 ************
   HARDWARE
 ************
-LSM303D 3D Compass and Accelerometer Carrier with Voltage Regulator
+LSM303D 3D
 https://www.pololu.com/product/2127
 https://www.pololu.com/file/0J703/LSM303D.pdf
+
+BMA220
+https://www.dfrobot.com/wiki/index.php/Triple_Axis_Accelerometer_BMA220(Tiny)_SKU:SEN0168
+http://image.dfrobot.com/image/data/SEN0168/BMA220%20datasheet.pdf
 
 ************
   ARTICLES
